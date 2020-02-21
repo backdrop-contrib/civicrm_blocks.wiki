@@ -8,4 +8,4 @@ I was getting inconsistent submissions with the "Could not find valid value for 
 
 In one of the rabbit holes I went down somebody suggested setting a value for output buffering in the PHP ini file.
 
-`output_buffering = 4096` seems to be doing the trick.
+`output_buffering = 8192` seems to be doing the trick.
